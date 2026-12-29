@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
+> A curated list of resources for the Bluesky API, AT Protocol (atproto) Lexicons, Jetstream firehose listeners, custom feed generators, bot frameworks, OAuth2 authentication, and decentralized social tooling.
+
+Bluesky is a decentralized social networking application built on the AT Protocol (Authenticated Transfer Protocol), an open, federated standard for large-scale social applications. Programmatic development within the Bluesky ecosystem encompasses interacting with Personal Data Servers (PDS), building custom algorithmic feeds, streaming real-time network events via Jetstream and Relays, operating custom labelers, and managing federated user identities (DIDs and handles). This list is intended for decentralized web developers, social protocol engineers, bot authors, algorithmic feed creators, and open web researchers.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Protocols & Platform Core](#official-protocols-platform-core)
@@ -17,12 +23,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of resources for the Bluesky API, AT Protocol (atproto) Lexicons, Jetstream firehose listeners, custom feed generators, bot frameworks, OAuth2 authentication, and decentralized social tooling.
-
-Bluesky is a decentralized social networking application built on the AT Protocol (Authenticated Transfer Protocol), an open, federated standard for large-scale social applications. Programmatic development within the Bluesky ecosystem encompasses interacting with Personal Data Servers (PDS), building custom algorithmic feeds, streaming real-time network events via Jetstream and Relays, operating custom labelers, and managing federated user identities (DIDs and handles). This list is intended for decentralized web developers, social protocol engineers, bot authors, algorithmic feed creators, and open web researchers.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Protocols & Platform Core
 
